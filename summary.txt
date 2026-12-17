@@ -1,0 +1,2 @@
+I completed the Linux labs on processes, jobs and signals.
+I also practised Git branching, merging and pull requests.
